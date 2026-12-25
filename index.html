@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raja Chinta, frontend and platform engineer</title>
+<meta name="description" content="Raja Srikar Karthik Chinta builds micro frontends, full-stack platforms and agentic AI workflows.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;800&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1b17c9;--paper:#f4f3ff;--sun:#ffd23f;--pink:#ff6b8b;--ink:#0e0b4a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--blue);color:var(--paper);font:1.05rem/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Unbounded,system-ui,sans-serif;line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+nav{position:fixed;top:1rem;left:50%;translate:-50%;display:flex;gap:1.2rem;background:var(--ink);padding:.6rem 1.4rem;border-radius:99px;z-index:9;white-space:nowrap}
+nav a{text-decoration:none;font-weight:700;font-size:.9rem}
+.hero{height:100svh;min-height:36rem;position:relative;display:flex;align-items:flex-end;padding:0 4vw 4vh}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+h1{position:relative;font-size:clamp(1.9rem,7.6vw,7rem);font-weight:800;letter-spacing:-.04em;pointer-events:none;text-shadow:0 0 40px var(--blue)}
+h1 small{display:block;font:700 clamp(1rem,2vw,1.4rem)/1.5 Manrope,sans-serif;letter-spacing:0;text-transform:none;max-width:32rem;margin-top:1.2rem}
+.tape{background:var(--sun);color:var(--ink);rotate:-2deg;width:110%;margin-left:-5%;overflow:hidden;padding:1rem 0;white-space:nowrap;position:relative}
+.tape div{display:inline-block;animation:m 25s linear infinite;font:800 1.6rem Unbounded,sans-serif}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:7rem 4vw}
+h2{font-size:clamp(2.2rem,7vw,5.5rem);margin-bottom:3rem}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem}
+.bento article{grid-column:span 3;border-radius:2rem;padding:2rem;background:var(--paper);color:var(--ink);min-height:14rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.bento .a{grid-column:span 4;background:var(--pink)}.bento .b{grid-column:span 2;background:var(--sun)}
+.bento .c{grid-column:span 2;background:var(--ink);color:var(--paper)}.bento .d{grid-column:span 4}
+.big{font-weight:800;letter-spacing:-.06em}
+.stack article{position:sticky;top:calc(5rem + var(--i)*3.5rem);min-height:19rem;border-radius:2rem;padding:1.2rem 2rem 2rem;margin-bottom:2rem;background:var(--paper);color:var(--ink);box-shadow:0 -10px 30px #0e0b4a55}
+.stack article:nth-child(2){background:var(--sun)}.stack article:nth-child(3){background:var(--pink)}
+.stack h3{font-size:clamp(1.2rem,3.5vw,2.2rem);margin-bottom:2rem}
+.stack p{max-width:40rem;font-size:1.2rem}
+footer{background:var(--ink);padding:7rem 4vw 3rem}
+footer a.big{display:block;text-decoration:none;font-size:clamp(2.6rem,11vw,10rem);color:var(--sun);margin-bottom:3rem}
+footer p a{margin-right:1.5rem}
+@media(max-width:45rem){.bento article{grid-column:span 6!important}}
+@media(prefers-reduced-motion:reduce){.tape div{animation:none}html{scroll-behavior:auto}}
+.more{margin-top:1.5rem;font:700 .9rem Manrope,sans-serif;background:var(--ink);color:var(--paper);border:0;border-radius:99px;padding:.6rem 1.2rem;cursor:pointer}
+.stack article{cursor:pointer}
+dialog{margin:auto;width:min(46rem,94vw);max-height:85vh;border:0;border-radius:1.5rem;padding:1.5rem 2rem;background:var(--paper);color:var(--ink);overscroll-behavior:contain}
+dialog::backdrop{background:#0e0b4acc;backdrop-filter:blur(6px)}
+dialog form{position:sticky;top:0;text-align:right}dialog .more{margin:0}
+dialog h4{margin:1.5rem 0 .5rem}dialog ul{padding-left:1.2rem}dialog li{margin-bottom:.4rem}
+body:has(dialog[open]){overflow:hidden}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#story">Story</a><a href="#hi">Say hi</a></nav>
+<header class="hero">
+<canvas aria-hidden="true"></canvas>
+<h1>Raja <span style="text-decoration:underline dotted var(--sun);text-decoration-thickness:.08em;text-underline-offset:.15em">Srikar</span><br>Karthik Chinta<small>Senior software engineer. I turn large, tangled products into fast, modular web platforms.</small></h1>
+</header>
+<div class="tape" aria-label="React, Next.js, TypeScript, Module Federation, Single SPA, Spring Boot, MCP"><div aria-hidden="true">React ✦ Next.js ✦ TypeScript ✦ Module Federation ✦ Single SPA ✦ Spring Boot ✦ MCP ✦ React ✦ Next.js ✦ TypeScript ✦ Module Federation ✦ Single SPA ✦ Spring Boot ✦ MCP ✦ </div></div>
+<main>
+<section id="work"><h2>What I’m<br>building now.</h2>
+<div class="bento">
+<article class="a"><h3>Agentic referral workflows</h3><p>Custom MCP servers and A2UI concepts that create patient referrals from secure messages and automate appointment scheduling.</p></article>
+<article class="b"><h3>Preact migration</h3><p>Moving legacy Oracle Visual Builder plugins to Preact, with LLMs generating boilerplate, tests and docs.</p></article>
+<article class="c"><h3>Spec-driven development</h3><p>Bringing specs, MCP servers and AI tools into daily engineering.</p></article>
+<article class="d"><h3>Referral Portal components</h3><p>A reusable library that keeps the interface consistent across teams.</p></article>
+</div></section>
+<section id="story" class="stack"><h2>9+ years,<br>stacked up.</h2>
+<article style="--i:0"><h3>Oracle · 2025 to now</h3><p>Agentic AI workflows, MCP servers and Preact migration.</p><button class="more" aria-haspopup="dialog">View experience</button><template><h4>Senior Software Engineer, March 2025 to present</h4><ul><li>Led a team of engineers architecting complex, scalable plugins, improving modularity across the EHR ecosystem.</li><li>Architected agentic AI workflows and custom MCP servers using A2UI concepts to create patient referrals from secure messages and schedule appointments.</li><li>Championed spec-driven development with MCP servers and agentic AI tools for refactoring, code generation and architectural design.</li><li>Migrated legacy Oracle Visual Builder plugins to Preact, using LLMs for boilerplate, unit tests and documentation.</li><li>Boosted development velocity by 40% with AI-driven accessibility checks and refactoring.</li><li>Built a reusable component library for the Patient Referral Portal.</li><li>Worked with PMs on the roadmap for migrating Millennium legacy systems.</li><li>Mentored engineers through code reviews and brown bag sessions.</li></ul></template></article>
+<article style="--i:1"><h3>Walmart · 2021 to 2025</h3><p>Merchant platforms and micro frontends.</p><button class="more" aria-haspopup="dialog">View experience</button><template><h4>Senior Software Engineer, May 2023 to March 2025</h4><ul><li>Architected a shared Global Navigation micro frontend across all merchant applications, increasing user engagement by 80%.</li><li>Gathered requirements with product managers and directors, estimated and broke down work.</li><li>Built a Daily Rundown dashboard for merchant metrics, saving 80% of the time spent searching for them.</li><li>Led and mentored UI developers, implementing micro frontends with React and Module Federation.</li><li>Pioneered the use of Single SPA.</li><li>Drove Cypress end-to-end automation, formatting standards and coverage gates, cutting manual testing effort by 90% and CI cycle times by 50%.</li></ul><h4>Software Engineer 3, January 2021 to May 2023</h4><ul><li>Led a Next.js space planning app with 100% user adoption.</li><li>Mentored developers across time zones and delivered ahead of schedule.</li><li>Integrated HashiCorp Vault for secrets management.</li><li>Deployed static builds on Kubernetes and optimized pipelines, saving 62% in cloud costs.</li><li>Built a Backend for Frontend API gateway for authentication and authorization.</li></ul><p>Making the Difference Awards, January 2022 and January 2025.</p></template></article>
+<article style="--i:2"><h3>Cognizant · 2015 to 2021</h3><p>Sam’s Club and Cigna engagements.</p><button class="more" aria-haspopup="dialog">View experience</button><template><h4>Full Stack Engineer, Sam’s Club, July 2019 to January 2021</h4><ul><li>Designed, built and tested a Recovery Rate Optimization project that improved liquidation revenue.</li><li>Integrated Walmart SSO with PingFederate (OAuth 2.0) and role-based access through a translation service between SSO and IAM.</li></ul><h4>Programmer Analyst, Cigna, India, August 2015 to June 2017</h4><ul><li>Used Hibernate to select, insert and update database records.</li><li>Developed COBOL batch programs for insurance claim reports on mainframes.</li></ul></template></article>
+</section>
+</main>
+<footer id="hi"><h2>Got a hard problem?</h2><a class="big" href="mailto:rajasrikar2010@gmail.com">say hello</a><p><a href="https://www.linkedin.com/in/karthikcrs">LinkedIn</a><a href="https://github.com/crskarthik">GitHub</a></p></footer>
+<dialog aria-labelledby="dt"><form method="dialog"><button class="more">Close</button></form><h3 id="dt"></h3><div></div></dialog>
+<script>
+const cv=document.querySelector('canvas'),g=cv.getContext('2d'),N=1500,T=Math.PI*2,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const shapes=[
+i=>{const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),a=i*2.39996;return[r*Math.cos(a),y,r*Math.sin(a)]},
+i=>{const a=i/N*T,b=i*2.39996,r=.8+.32*Math.cos(b);return[r*Math.cos(a),.32*Math.sin(b),r*Math.sin(a)]},
+i=>{const t=i/N,a=t*T*4+(i%2)*Math.PI;return[.6*Math.cos(a),t*2.4-1.2,.6*Math.sin(a)]},
+i=>[(i%12)/6-.92,(Math.floor(i/12)%12)/6-.92,Math.floor(i/144)/5-1]];
+const p=Array.from({length:N},(_,i)=>shapes[0](i));
+let cur=0,w,h,mx=0,my=0;
+function set(k){cur=k}
+function size(){const d=Math.min(devicePixelRatio,2);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0);if(calm)draw(0)}
+function draw(t){
+g.clearRect(0,0,w,h);
+const ry=t/4000+mx,rx=.35+my,R=Math.min(w,h)*.36,cx=w>800?w*.68:w/2,cy=h*.4;
+for(let i=0;i<N;i++){
+const q=p[i],s=shapes[cur](i);for(let j=0;j<3;j++)q[j]+=(s[j]-q[j])*.05;
+const x=q[0]*Math.cos(ry)+q[2]*Math.sin(ry),z=q[2]*Math.cos(ry)-q[0]*Math.sin(ry),y=q[1]*Math.cos(rx)-z*Math.sin(rx),zz=z*Math.cos(rx)+q[1]*Math.sin(rx),k=3/(3-zz);
+g.fillStyle=i%9?'#f4f3ff':i%2?'#ffd23f':'#ff6b8b';g.globalAlpha=Math.max(.15,.6+zz*.4);
+g.beginPath();g.arc(cx+x*R*k,cy+y*R*k,1.7*k,0,T);g.fill()}}
+addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*1.6;my=(e.clientY/innerHeight-.5)*.8});
+addEventListener('resize',size);size();set(0);
+if(!calm){setInterval(()=>set((cur+1)%4),5000);(function loop(t){if(scrollY<h)draw(t||0);requestAnimationFrame(loop)})()}
+const dlg=document.querySelector('dialog');
+document.querySelectorAll('.stack article').forEach(a=>a.onclick=()=>{dlg.querySelector('#dt').textContent=a.querySelector('h3').textContent;dlg.querySelector('div').innerHTML=a.querySelector('template').innerHTML;dlg.showModal();dlg.scrollTop=0});
+dlg.onclick=e=>{if(e.target==dlg)dlg.close()};
+</script>
+</body>
+</html>
